@@ -45,3 +45,29 @@ Before you start, ensure you have the following software installed:
    ```bash
    git clone https://github.com/GouthamOfTheNP/SecurityCamera.git
    cd SecurityCamera
+
+## Usage
+
+1. **Start the Application**: Launch the app to start the live video feed from the camera.
+2. **Enable Motion Detection**: Turn on the motion detection feature to receive email notifications when movement is detected.
+3. **Frame Extraction**: Capture still frames by clicking the "Capture Frame" button in the UI.
+4. **View Processed Videos**: Watch the processed video stream directly in the app or save it for further analysis.
+
+## Configuration
+The following configuration settings can be adjusted:
+- **Camera IP Address**: Specify the camera IP for live streaming.
+- **Email Configuration**: Set up SMTP details for sending email notifications.
+
+## Contributing
+Contributions are welcome! Please feel free to fork the repository and submit a pull request. Ensure that your changes are well-tested and documented.
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgements
+- **OpenCV**: For video processing and motion detection.
+- **PyQt6**: For building the graphical user interface (GUI).
+- **smtplib**: For sending email alerts.
+
+## Contact
+For questions or support, please contact me at **newsgsnc@gmail.com**.
